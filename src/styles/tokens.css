@@ -1,0 +1,66 @@
+/* Optional licensed Brier font hook — drop Brier-Bold.woff2 into /public/fonts/ */
+@font-face {
+  font-family: 'Brier';
+  src: url('/fonts/Brier-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Core Palette — Measured from landonorris.com */
+  --color-graphite: #282c20;
+  --color-graphite-deep: #1d2017;
+  --color-ink: #111111;
+  --color-warm-mist: #f4f4ed;
+  --color-silver: #dde1d2;
+  --color-sage: #b4b8a5;
+  --color-slate: #535450;
+  --color-border-dark: #383d2e;
+  --color-lime: #d2ff00;
+  --color-lime-olive: #b2c73a;
+
+  /* Typography */
+  --font-display: 'Brier', 'Fraunces', Georgia, serif;
+  --font-sans: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(3.25rem, 8.2vw, 7.25rem);
+  --text-display: clamp(2.5rem, 5.8vw, 5.8rem);
+  --text-h2: clamp(2rem, 4.2vw, 4rem);
+  --text-h3: clamp(1.35rem, 2.2vw, 2rem);
+  --text-lead: clamp(1.125rem, 1.5vw, 1.375rem);
+  --text-body: 1.0625rem; /* 17px measured */
+  --text-ui: 0.875rem; /* 14px */
+  --text-micro: 0.75rem; /* 12px */
+
+  /* Radii */
+  --radius-xs: 7.2px;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Spacing System */
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 3.2vw, 3rem);
+  --section-pad: clamp(4.5rem, 9vw, 8.5rem);
+
+  /* Motion */
+  --ease-lando: cubic-bezier(0.65, 0.05, 0, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 0.32s;
+  --dur-base: 0.55s;
+  --dur-ambient: 0.75s;
+
+  /* Z-index layers */
+  --z-bg: 0;
+  --z-content: 10;
+  --z-header: 100;
+  --z-drawer: 150;
+  --z-modal: 200;
+  --z-transition: 250;
+  --z-preloader: 300;
+  --z-cursor: 400;
+}
